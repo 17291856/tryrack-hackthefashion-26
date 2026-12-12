@@ -1,0 +1,186 @@
+{
+ "1": [
+  {
+   "start": 0.05,
+   "end": 3.161,
+   "text": "Most of us wear only about 20% of our closet."
+  },
+  {
+   "start": 3.161,
+   "end": 6.15,
+   "text": "And most try-on demos swap a single shirt"
+  },
+  {
+   "start": 6.15,
+   "end": 8.569,
+   "text": "and burn credits on blurry photos."
+  }
+ ],
+ "2": [
+  {
+   "start": 0.05,
+   "end": 2.676,
+   "text": "One click loads a sample closet:"
+  },
+  {
+   "start": 2.676,
+   "end": 6.286,
+   "text": "an AI-generated studio model and 4 garments."
+  },
+  {
+   "start": 6.286,
+   "end": 8.262,
+   "text": "Before any credit is spent"
+  },
+  {
+   "start": 8.262,
+   "end": 11.482,
+   "text": "every photo is checked right in the browser:"
+  },
+  {
+   "start": 11.482,
+   "end": 15.288,
+   "text": "resolution, framing, lighting, sharpness, background."
+  },
+  {
+   "start": 15.288,
+   "end": 18.004,
+   "text": "And the person must be a consenting adult."
+  }
+ ],
+ "3": [
+  {
+   "start": 0.05,
+   "end": 1.231,
+   "text": "Pick a full outfit"
+  },
+  {
+   "start": 1.231,
+   "end": 3.966,
+   "text": "and TryRack dresses you from the inside out."
+  },
+  {
+   "start": 3.966,
+   "end": 6.011,
+   "text": "Jeans first, then the sweater"
+  },
+  {
+   "start": 6.011,
+   "end": 7.511,
+   "text": "then the suede jacket"
+  },
+  {
+   "start": 7.511,
+   "end": 9.761,
+   "text": "each layer rendered by Clothsy AI"
+  },
+  {
+   "start": 9.761,
+   "end": 11.057,
+   "text": "on top of the last."
+  }
+ ],
+ "4": [
+  {
+   "start": 0.05,
+   "end": 3.389,
+   "text": "In our live run, the layers took"
+  },
+  {
+   "start": 3.389,
+   "end": 6.31,
+   "text": "15.6, 18.0 and 24.4 seconds."
+  },
+  {
+   "start": 6.31,
+   "end": 9.348,
+   "text": "60.7 seconds for the whole look"
+  },
+  {
+   "start": 9.348,
+   "end": 11.057,
+   "text": "and 3/3 succeeded."
+  }
+ ],
+ "5": [
+  {
+   "start": 0.05,
+   "end": 1.783,
+   "text": "Drag the before and after"
+  },
+  {
+   "start": 1.783,
+   "end": 3.725,
+   "text": "slider to check every layer."
+  },
+  {
+   "start": 3.725,
+   "end": 7.271,
+   "text": "The result is always labeled as an AI preview."
+  }
+ ],
+ "6": [
+  {
+   "start": 0.05,
+   "end": 2.837,
+   "text": "Every look is saved to an on-device Lookbook"
+  },
+  {
+   "start": 2.837,
+   "end": 5.243,
+   "text": "that outlives Clothsy's 24-hour links"
+  },
+  {
+   "start": 5.243,
+   "end": 6.636,
+   "text": "with per-layer timings"
+  },
+  {
+   "start": 6.636,
+   "end": 9.17,
+   "text": "and a thumbs up or down accuracy rating."
+  },
+  {
+   "start": 9.17,
+   "end": 11.85,
+   "text": "Shuffle picks your least-worn pieces"
+  },
+  {
+   "start": 11.85,
+   "end": 14.747,
+   "text": "and Compare renders up to 3 in parallel."
+  }
+ ],
+ "7": [
+  {
+   "start": 0.05,
+   "end": 3.408,
+   "text": "Under the hood, the API key stays on the server"
+  },
+  {
+   "start": 3.408,
+   "end": 5.646,
+   "text": "uploads are cached for 24 hours"
+  },
+  {
+   "start": 5.646,
+   "end": 8.235,
+   "text": "idempotency keys stop double charges"
+  },
+  {
+   "start": 8.235,
+   "end": 11.033,
+   "text": "and an access code protects the credits."
+  },
+  {
+   "start": 11.033,
+   "end": 11.995,
+   "text": "TryRack."
+  },
+  {
+   "start": 11.995,
+   "end": 13.413,
+   "text": "Wear what you already own."
+  }
+ ]
+}

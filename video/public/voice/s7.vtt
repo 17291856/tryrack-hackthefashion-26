@@ -1,0 +1,12 @@
+1
+00:00:00,050 --> 00:00:11,033
+Under the hood, the API key stays on the server, uploads are cached for twenty-four hours, idempotency keys stop double charges, and an access code protects the credits.
+
+2
+00:00:11,033 --> 00:00:11,995
+TryRack.
+
+3
+00:00:11,995 --> 00:00:13,413
+Wear what you already own.
+

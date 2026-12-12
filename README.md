@@ -6,6 +6,7 @@ Most of us wear 20% of our closet. TryRack helps you *wear what you already own*
 
 - **Live prototype:** https://tryrack-hackthefashion-26.vercel.app
 - **Judge Access Code:** `HACKFASHION26` *(protects our 100-credit hackathon quota)*
+- **Demo video:** https://youtu.be/RxRPni2MabU *(Unlisted, 89s)*
 - **Source code:** https://github.com/17291856/tryrack-hackthefashion-26
 
 ![TryRack sample wardrobe ready for 3-layer try-on](assets/screenshots/01-closet-ready.png)

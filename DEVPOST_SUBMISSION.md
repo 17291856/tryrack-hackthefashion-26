@@ -10,7 +10,7 @@
 ## Links
 - **Live URL:** https://tryrack-hackthefashion-26.vercel.app *(Judge Access Code: `HACKFASHION26`)*
 - **GitHub Repo:** https://github.com/17291856/tryrack-hackthefashion-26
-- **Demo Video:** TBD *(still needs 1–3 min demo recording before Devpost submit; deadline 2026-12-31 17:00 EST)*
+- **Demo Video:** https://youtu.be/RxRPni2MabU *(89s Unlisted YouTube demo)*
 
 ## Inspiration
 Most people wear 20% of their closet and struggle to visualize how individual items layer together before getting dressed. Existing virtual try-on demos usually wrap a single call to replace a t-shirt and fail silently on blurry or dark photos.

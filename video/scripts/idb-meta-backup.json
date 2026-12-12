@@ -1,0 +1,115 @@
+{
+ "blob:garment-27713666-4720-4856-bff6-b8be16b263ff": {
+  "type": "image/jpeg",
+  "size": 101995
+ },
+ "blob:garment-be5bc1bc-4f06-4b60-ae40-8064db543cbc": {
+  "type": "image/jpeg",
+  "size": 163275
+ },
+ "blob:garment-c27f04e3-d4fc-415a-bd57-91647b07c6a1": {
+  "type": "image/jpeg",
+  "size": 144475
+ },
+ "blob:garment-c55770e8-d118-41b6-bca4-03f0b7ad9942": {
+  "type": "image/jpeg",
+  "size": 109053
+ },
+ "blob:look-d3f92660-5c50-4379-b7b2-77d16ff29b15": {
+  "type": "image/jpeg",
+  "size": 101575
+ },
+ "blob:person-5c509116-eaaa-488a-895d-be5c75d2e4a5": {
+  "type": "image/jpeg",
+  "size": 63149
+ },
+ "tryrack-meta-v1": {
+  "closet": [
+   {
+    "key": "garment-c55770e8-d118-41b6-bca4-03f0b7ad9942",
+    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA…",
+    "title": "Indigo straight-leg denim jeans",
+    "slot": "bottom",
+    "wears": 1,
+    "addedAt": 1797044472320,
+    "imageId": "img_eyJrIjoibG9va3MvYXBpL3E4MVpfdmxGMTJrVFZKZE1NeTlNLmpwZyIsImEiOiJhY2NfTjZyWnludmdGOUxKIiwieCI6MTc5NzEzMDg3NDg4OH0.maB-d3_tHGU4P5WXI12j4B0i6ZQq-vg3FjKuRjTuJuc",
+    "expiresAt": "2026-12-13T03:01:14.888Z"
+   },
+   {
+    "key": "garment-be5bc1bc-4f06-4b60-ae40-8064db543cbc",
+    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA…",
+    "title": "Sage ribbed knit sweater",
+    "slot": "top",
+    "wears": 1,
+    "addedAt": 1797044472358,
+    "imageId": "img_eyJrIjoibG9va3MvYXBpL0ltemRrTXNjanpQVHNOMXFkQVpiLmpwZyIsImEiOiJhY2NfTjZyWnludmdGOUxKIiwieCI6MTc5NzEzMDg5MDg2M30.nf6ePqoLFpMOqRA5_ktYUhiVZAdu3iXUjy63EXpMwk8",
+    "expiresAt": "2026-12-13T03:01:30.863Z"
+   },
+   {
+    "key": "garment-c27f04e3-d4fc-415a-bd57-91647b07c6a1",
+    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA…",
+    "title": "Blue striped Oxford shirt",
+    "slot": "top",
+    "wears": 0,
+    "addedAt": 1797044472388
+   },
+   {
+    "key": "garment-27713666-4720-4856-bff6-b8be16b263ff",
+    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA…",
+    "title": "Tan suede trucker jacket",
+    "slot": "outer",
+    "wears": 1,
+    "addedAt": 1797044472416,
+    "imageId": "img_eyJrIjoibG9va3MvYXBpL1RwLWR4SHJoMkVJODRGNGJfc3dPLmpwZyIsImEiOiJhY2NfTjZyWnludmdGOUxKIiwieCI6MTc5NzEzMDkwOTI3NH0.zowu28dVLz4LOWMxHazoNVzy66b_jPsQl942_h6W1So",
+    "expiresAt": "2026-12-13T03:01:49.274Z"
+   }
+  ],
+  "looks": [
+   {
+    "id": "82fcc86e-8f63-4881-8690-858c3b5d1f64",
+    "key": "look-d3f92660-5c50-4379-b7b2-77d16ff29b15",
+    "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA…",
+    "garmentKeys": [
+     "garment-c55770e8-d118-41b6-bca4-03f0b7ad9942",
+     "garment-be5bc1bc-4f06-4b60-ae40-8064db543cbc",
+     "garment-27713666-4720-4856-bff6-b8be16b263ff"
+    ],
+    "titles": [
+     "Indigo straight-leg denim jeans",
+     "Sage ribbed knit sweater",
+     "Tan suede trucker jacket"
+    ],
+    "totalMs": 60745.599999997765,
+    "steps": [
+     {
+      "title": "Indigo straight-leg denim jeans",
+      "ms": 15551.5
+     },
+     {
+      "title": "Sage ribbed knit sweater",
+      "ms": 18028.400000002235
+     },
+     {
+      "title": "Tan suede trucker jacket",
+      "ms": 24385.79999999702
+     }
+    ],
+    "createdAt": 1797044535883
+   }
+  ],
+  "stats": {
+   "tryons": 3,
+   "ok": 3,
+   "failed": 0,
+   "uploads": 4,
+   "reused": 0,
+   "msTotal": 57965.699999999255
+  },
+  "person": {
+   "key": "person-5c509116-eaaa-488a-895d-be5c75d2e4a5",
+   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA…",
+   "imageId": "img_eyJrIjoibG9va3MvYXBpL0hHTmRyRWxYNFVGQjBLdTF1RWpXLmpwZyIsImEiOiJhY2NfTjZyWnludmdGOUxKIiwieCI6MTc5NzEzMDg3NDMzNX0.fkBGSiPQY13HRng0AmyuuCb0iyEW0H-ECS00arkjHPE",
+   "expiresAt": "2026-12-13T03:01:14.335Z"
+  }
+ }
+}

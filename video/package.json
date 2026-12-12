@@ -1,0 +1,26 @@
+{
+  "name": "tryrack-demo-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion demo video for TryRack (HackTheFashion Global 26)",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render src/index.ts TryRackDemo out/tryrack-demo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}
