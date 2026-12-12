@@ -65,6 +65,7 @@ export default function Studio() {
   const [selected, setSelected] = useState<string[]>([]);
   const [jobs, setJobs] = useState<Job[]>([]);
   const [msg, setMsg] = useState<string | null>(null);
+  const [loadingSample, setLoadingSample] = useState(false);
   const [personFull, setPersonFull] = useState<string | null>(null);
   const metaRef = useRef(meta);
 
@@ -201,6 +202,60 @@ export default function Studio() {
     if (!chosen.length) return setMsg("Add a few pieces to your closet first.");
     setMode("outfit");
     setSelected(chosen.map((g) => g.key));
+  }
+
+  /** One-click studio wardrobe for judges & first-time visitors (synthetic AI photos, zero user PII). */
+  async function loadSampleCloset() {
+    if (loadingSample || busy) return;
+    setLoadingSample(true);
+    setMsg(null);
+    try {
+      const m = metaRef.current;
+      const toFile = async (url: string, name: string) => {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`Could not load sample asset ${name}`);
+        const blob = await res.blob();
+        return new File([blob], name, { type: "image/jpeg" });
+      };
+      const personFile = await toFile("/samples/model-studio.jpg", "model-studio.jpg");
+      const prepPerson = await prepareImage(personFile, "person");
+      if (m.person) await delBlob(m.person.key);
+      const personKey = "person-" + uid();
+      await putBlob(personKey, prepPerson.blob);
+
+      const sampleSpecs: Array<{ url: string; file: string; title: string; slot: Slot; defaultPick: boolean }> = [
+        { url: "/samples/blue-denim-jeans.jpg", file: "blue-denim-jeans.jpg", title: "Indigo straight-leg denim jeans", slot: "bottom", defaultPick: true },
+        { url: "/samples/sage-knit-sweater.jpg", file: "sage-knit-sweater.jpg", title: "Sage ribbed knit sweater", slot: "top", defaultPick: true },
+        { url: "/samples/striped-oxford-shirt.jpg", file: "striped-oxford-shirt.jpg", title: "Blue striped Oxford shirt", slot: "top", defaultPick: false },
+        { url: "/samples/tan-suede-jacket.jpg", file: "tan-suede-jacket.jpg", title: "Tan suede trucker jacket", slot: "outer", defaultPick: true },
+      ];
+
+      const added: Garment[] = [];
+      const defaultSelected: string[] = [];
+      for (const spec of sampleSpecs) {
+        const f = await toFile(spec.url, spec.file);
+        const prep = await prepareImage(f, "garment");
+        const key = "garment-" + uid();
+        await putBlob(key, prep.blob);
+        added.push({ key, thumb: prep.thumb, title: spec.title, slot: spec.slot, wears: 0, addedAt: wall() });
+        if (spec.defaultPick) defaultSelected.push(key);
+      }
+
+      setConsent(true);
+      setPersonPrep(null);
+      setPending([]);
+      await commit({
+        ...m,
+        person: { key: personKey, thumb: prepPerson.thumb },
+        closet: [...added, ...m.closet],
+      });
+      setMode("outfit");
+      setSelected(defaultSelected);
+    } catch (e) {
+      setMsg((e as Error).message);
+    } finally {
+      setLoadingSample(false);
+    }
   }
 
   const selectedGarments = useMemo(
@@ -353,6 +408,14 @@ export default function Studio() {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2 text-xs">
+          <button
+            onClick={loadSampleCloset}
+            disabled={loadingSample || busy}
+            className="rounded-full border border-stone-300 bg-white px-3 py-1 font-medium text-stone-800 hover:bg-stone-100 disabled:opacity-40"
+            title="Load a studio demo model and 4 garments ready for 3-layer try-on"
+          >
+            {loadingSample ? "Loading samples…" : "Load sample closet"}
+          </button>
           {mock !== null && (
             <span className={`rounded-full px-2.5 py-1 ${mock ? "bg-amber-100 text-amber-900" : "bg-emerald-100 text-emerald-900"}`}>
               {mock ? "Demo mode (no API key): results are placeholders" : "Live · Clothsy AI try-on"}
@@ -363,12 +426,14 @@ export default function Studio() {
               <span className="text-stone-600">Access code</span>
               <input
                 value={code}
+                placeholder="See Devpost / README"
+                aria-label="Access code"
                 onChange={(e) => {
                   setCode(e.target.value);
                   setAccessCode(e.target.value);
                   sessionStorage.setItem("tryrack-code", e.target.value);
                 }}
-                className="w-28 rounded border border-stone-300 bg-white px-2 py-1"
+                className="w-36 rounded border border-stone-300 bg-white px-2 py-1"
               />
             </label>
           )}

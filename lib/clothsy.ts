@@ -136,7 +136,7 @@ export async function getTryon(id: string): Promise<Tryon> {
     // Mock "result": the person photo, so the UI flow is testable without credits.
     return { id, status: "success", resultUrl: mockResolve(t.person) };
   }
-  if (!/^[A-Za-z0-9_-]{6,80}$/.test(id)) throw new ClothsyError(400, "BAD_ID", "Bad try-on id");
+  if (!/^[A-Za-z0-9._-]{4,512}$/.test(id) || id.includes("..")) throw new ClothsyError(400, "BAD_ID", "Bad try-on id");
   const r = await call<Tryon>(`/tryons/${id}`, { method: "GET" });
   return { id: r.id, status: r.status, resultUrl: r.resultUrl ?? null, message: r.message };
 }

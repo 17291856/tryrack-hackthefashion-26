@@ -6,7 +6,9 @@ import { errorResponse } from "@/lib/http";
 function parseRef(v: unknown): ImageRef | null {
   if (!v || typeof v !== "object") return null;
   const o = v as Record<string, unknown>;
-  if (typeof o.imageId === "string" && /^img_[\w-]{2,80}$/.test(o.imageId)) return { imageId: o.imageId };
+  if (typeof o.imageId === "string" && /^img_[A-Za-z0-9._-]{2,512}$/.test(o.imageId) && !o.imageId.includes("..")) {
+    return { imageId: o.imageId };
+  }
   if (typeof o.url === "string" && /^https:\/\/[^\s]+$/.test(o.url) && o.url.length < 2048) return { url: o.url };
   if (typeof o.url === "string" && o.url.startsWith("data:") && isMock()) return { url: o.url };
   return null;
