@@ -10,7 +10,7 @@
 ## Links
 - **Live URL:** https://tryrack-hackthefashion-26.vercel.app *(Judge Access Code: `HACKFASHION26`)*
 - **GitHub Repo:** https://github.com/17291856/tryrack-hackthefashion-26
-- **Demo Video:** https://youtu.be/RxRPni2MabU *(89s Unlisted YouTube demo)*
+- **Demo Video:** https://youtu.be/RxRPni2MabU *(89s YouTube demo)*
 
 ## Inspiration
 A quarter of the clothes in the average UK wardrobe haven't been worn for a year ([WRAP, 2022](https://www.circularonline.co.uk/?p=57037)), and it's hard to visualize how individual items layer together before getting dressed. Existing virtual try-on demos usually wrap a single call to replace a t-shirt and fail silently on blurry or dark photos.
