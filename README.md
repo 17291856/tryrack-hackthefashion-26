@@ -2,7 +2,7 @@
 
 **Track: Styling & Wardrobe** · HackTheFashion Global'26 · built on the [Clothsy AI try-on API](https://clothsyai.fabricvton.com/docs/api/)
 
-Most of us wear 20% of our closet. TryRack helps you *wear what you already own*: snap your clothes once, run client-side photo quality checks before spending an API credit, layer a full outfit inside-out, or compare up to 3 pieces in parallel.
+A quarter of the clothes in the average UK wardrobe haven't been worn for a year ([WRAP, 2022](https://www.circularonline.co.uk/?p=57037)). TryRack helps you *wear what you already own*: snap your clothes once, run client-side photo quality checks before spending an API credit, layer a full outfit inside-out, or compare up to 3 pieces in parallel.
 
 - **Live prototype:** https://tryrack-hackthefashion-26.vercel.app
 - **Judge Access Code:** `HACKFASHION26` *(protects our 100-credit hackathon quota)*
@@ -14,10 +14,17 @@ Most of us wear 20% of our closet. TryRack helps you *wear what you already own*
 ![TryRack live try-on metrics and comparison view](assets/screenshots/03-compare-stats.png)
 
 ## Quick try for judges
-1. Open https://tryrack-hackthefashion-26.vercel.app
-2. Enter access code **`HACKFASHION26`** in the top-right `Access code` field.
+1. Open https://tryrack-hackthefashion-26.vercel.app/?code=HACKFASHION26 (the link fills in the access code).
+2. The page opens on a **recorded** 3-layer result from the live API (12 Dec 2026) with a before/after slider, so you can see the output even if the try-on service is unavailable.
 3. Click **`Load sample closet`** in the header to load an AI-generated full-body studio model and 4 studio garments (`Indigo straight-leg denim jeans`, `Sage ribbed knit sweater`, `Blue striped Oxford shirt`, `Tan suede trucker jacket`) through the real client-side `PhotoChecks` pipeline.
 4. Click **`Try on outfit (3 layers)`** (or switch to **`Compare up to 3`**) to watch live Clothsy AI rendering and inspect the Before/After slider in Lookbook.
+
+## Project timeline
+TryRack is an existing project: a first version running in mock mode (no live API) was committed on 6 December 2026, before the submission period opened on 8 December.
+
+Added during the submission period:
+- **12 Dec:** live Clothsy API integration, the AI-generated sample closet and the verified 3-layer run.
+- **26 Dec:** that recorded result on the first screen; `?code=` judge link; a visible hint when the access code is missing; a clear message, with a link to the recorded result, when the try-on service is unavailable. The organisers [announced a temporary API outage](https://hackthefashion-global-26.devpost.com/updates) on 25 December.
 
 ## What it does
 - **Layered outfit try-on.** Pick a bottom, a top, and outerwear. TryRack dresses you inside-out — bottoms first, then top, then jacket — feeding each Clothsy result URL into the next layer.

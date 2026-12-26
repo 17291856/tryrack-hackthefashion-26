@@ -45,6 +45,7 @@ const FRIENDLY: Record<string, string> = {
   INSUFFICIENT_CREDITS: "The demo has used up its try-on credits.",
   RATE_LIMITED: "Too many try-ons at once — waiting a moment and retrying.",
   ACCESS_DENIED: "This demo needs an access code.",
+  UNAVAILABLE: "Clothsy's try-on service is temporarily unavailable. Your photo and closet are saved — please try again later.",
 };
 function friendly(code: string | undefined, fallback: string | undefined) {
   return (code && FRIENDLY[code]) || fallback || "Something went wrong";

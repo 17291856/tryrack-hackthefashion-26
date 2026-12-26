@@ -13,7 +13,7 @@
 - **Demo Video:** https://youtu.be/RxRPni2MabU *(89s Unlisted YouTube demo)*
 
 ## Inspiration
-Most people wear 20% of their closet and struggle to visualize how individual items layer together before getting dressed. Existing virtual try-on demos usually wrap a single call to replace a t-shirt and fail silently on blurry or dark photos.
+A quarter of the clothes in the average UK wardrobe haven't been worn for a year ([WRAP, 2022](https://www.circularonline.co.uk/?p=57037)), and it's hard to visualize how individual items layer together before getting dressed. Existing virtual try-on demos usually wrap a single call to replace a t-shirt and fail silently on blurry or dark photos.
 
 ## What it does
 TryRack is a local-first virtual wardrobe and styling studio built around the **Clothsy AI Virtual Try-On API**:

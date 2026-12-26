@@ -21,6 +21,7 @@ import {
 } from "@/lib/client/store";
 import { PhotoChecks } from "./PhotoChecks";
 import { CompareSlider } from "./CompareSlider";
+import { RecordedRun } from "./RecordedRun";
 
 type Job = {
   id: string;
@@ -74,8 +75,10 @@ export default function Studio() {
       metaRef.current = m;
       setMeta(m);
       setReady(true);
-      const saved = sessionStorage.getItem("tryrack-code");
+      // A link such as /?code=XXXX fills the access code, so invited testers don't have to type it.
+      const saved = new URLSearchParams(window.location.search).get("code") || sessionStorage.getItem("tryrack-code");
       if (saved) {
+        sessionStorage.setItem("tryrack-code", saved);
         setCode(saved);
         setAccessCode(saved);
       }
@@ -440,6 +443,8 @@ export default function Studio() {
         </div>
       </header>
 
+      <RecordedRun />
+
       {msg && (
         <div role="alert" className="mb-6 rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-900">
           {msg}
@@ -647,6 +652,9 @@ export default function Studio() {
               </button>
               {!meta.person && <span className="text-sm text-stone-400">Add your photo first.</span>}
               {meta.person && !selected.length && <span className="text-sm text-stone-400">Select clothes from your closet.</span>}
+              {mock === false && needCode && !code && (
+                <span className="text-sm text-amber-300">Enter the access code at the top of the page to run a live try-on.</span>
+              )}
             </div>
 
             {jobs.length > 0 && (
@@ -662,7 +670,12 @@ export default function Studio() {
                       {look && personFull ? (
                         <LookImage look={look} before={personFull} />
                       ) : j.error ? (
-                        <p className="text-sm text-rose-300">{j.error}</p>
+                        <p className="text-sm text-rose-300">
+                          {j.error}{" "}
+                          <a href="#recorded-run" className="underline">
+                            See a recorded result
+                          </a>
+                        </p>
                       ) : (
                         <div className="flex aspect-[3/4] items-center justify-center rounded-lg bg-stone-700/50 text-sm text-stone-300">
                           <span className="animate-pulse">{j.stage}…</span>
